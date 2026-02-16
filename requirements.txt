@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+google-cloud-aiplatform
+google-cloud-bigquery
+google-cloud-aiplatform
+
+pandas
+numpy
+scikit-learn
+
+python-dotenv
